@@ -36,7 +36,7 @@ class ViewController: UIViewController {
         self.mainButton.frame.origin.x = placeX
         self.mainButton.frame.origin.y = placeY
         
-        let colors: [UIColor] = [.blue, .green, .red, .orange,.brown,.darkGray, .black, .yellow, .purple]
+        let colors: [UIColor] = [.blue, .red,.brown,.darkGray, .orange, .black, .yellow,.green, .purple]
            mainButton.backgroundColor = colors.randomElement()
         
     }
